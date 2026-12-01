@@ -1,6 +1,6 @@
 # PinKeep 安装与使用（Chrome 116+）
 
-这是独立发行的 Beta 验收候选，不是 Chrome 商店版。
+这是独立发行的 Public Beta，不是 Chrome 商店版。[打开官方下载页](https://github.com/ingj1a/PinKeep/releases/tag/v2.0.0.32-beta.1)。
 
 1. 从作者确认的 GitHub Releases 页面获取 ZIP，核对 SHA256（可选但推荐）。不要从陌生转载链接安装。
 2. 解压到长期保留的文件夹，例如 D:\Apps\PinKeep。不要直接打开 ZIP，也不要选择 ZIP 所在目录。

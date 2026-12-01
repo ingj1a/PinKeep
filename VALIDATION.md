@@ -17,6 +17,6 @@
 
 49 个第一方脚本由 610,965 字节降至 440,460 字节。三次受控样本中，生产版启动及下载测量耗时增加，转换耗时接近；当前证据不支持性能提升结论。测试包含自动化轮询成本，不能外推真实网站速度或全部设备资源占用。
 
-本仓库不包含业务源码、内部测试或私人诊断。工程测试不代表第三方认证，也不代表所有网站成功率。安装包仍未开放下载；正式放行后欢迎用户提供可复现的环境与结果反馈。
+本仓库不包含完整研发工程、内部测试或私人诊断。工程测试不代表第三方认证，也不代表所有网站成功率。[Public Beta 1](https://github.com/ingj1a/PinKeep/releases/tag/v2.0.0.32-beta.1) 已开放，欢迎用户提供可复现的环境与结果反馈。发布不改变上述未验证项及第三方核查状态。
 
 外站示例：[MDN 标准视频页面](https://mdn.github.io/learning-area/html/multimedia-and-embedding/video-and-audio-content/multiple-video-formats.html)。单个示例通过不代表 Pinterest、YouTube、Bilibili 等平台已全部验收。

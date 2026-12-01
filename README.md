@@ -6,9 +6,13 @@
 
 ![PinKeep 品牌主视觉](assets/cover.png)
 
-## 当前阶段 · Beta 发布准备
+## 当前阶段 · Public Beta 1
 
-版本：2.0.0.32（Stage IV.4）。这里是官方产品发行与用户反馈仓库，并非完整开发源码仓库。安装附件将在实机验收与适用授权义务完成后通过 [Releases](https://github.com/ingj1a/PinKeep/releases) 发布；目前尚未开放下载。
+版本：2.0.0.32（Stage IV.4）。这里是官方产品发行与用户反馈仓库，完整研发工程保留在私人仓库。
+
+**[下载 Public Beta 1](https://github.com/ingj1a/PinKeep/releases/tag/v2.0.0.32-beta.1)** · [安装教程](INSTALL.md) · [反馈问题](https://github.com/ingj1a/PinKeep/issues/new/choose)
+
+当前为测试版，兼容性和第三方授权核查仍有未完成项；请先阅读发行说明、[验证范围](VALIDATION.md) 和 [授权状态](LICENSE-STATUS.md)。
 
 ## 产品能力
 
@@ -26,7 +30,7 @@
 
 ## 下载与使用
 
-最低要求 Chrome 116；当前生产候选已在 Windows / Chrome 143 的受控环境实测，其他版本与真实站点覆盖仍待用户验证。发行后请从 [Releases](https://github.com/ingj1a/PinKeep/releases) 获取明确标注的安装 ZIP，不要下载自动生成的 Source code 压缩包。
+最低要求 Chrome 116；当前 Beta 已在 Windows / Chrome 143 的受控环境及有限真实页面实测，其他版本与网站覆盖仍待用户验证。请从 [Public Beta 1](https://github.com/ingj1a/PinKeep/releases/tag/v2.0.0.32-beta.1) 获取明确标注的安装 ZIP 和 SHA256SUMS.txt，不要下载自动生成的 Source code 压缩包。
 
 [安装与更新说明](INSTALL.md) · [常见问题](FAQ.md) · [权限说明](PERMISSIONS.md) · [隐私说明](PRIVACY.md)
 

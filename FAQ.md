@@ -2,7 +2,7 @@
 
 ## 现在可以下载吗？
 
-暂未开放下载。当前版本为 2.0.0.32，生产候选正在进行发行前核查。通过实机验收、第三方授权审查并获维护者批准后，安装附件会出现在 [Releases](https://github.com/ingj1a/PinKeep/releases)。请勿把 GitHub 自动生成的 Source code ZIP 当作安装包。
+可以下载 [Public Beta 1](https://github.com/ingj1a/PinKeep/releases/tag/v2.0.0.32-beta.1)，插件版本为 2.0.0.32。下载明确命名的安装 ZIP 并核对 SHA256SUMS.txt。测试版的覆盖范围、已知限制和仍在核查的第三方事项见发行说明。请勿把 GitHub 自动生成的 Source code ZIP 当作安装包。
 
 ## PinKeep 适合谁？
 
