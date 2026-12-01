@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用交流与经验 / Discussions
+    url: https://github.com/ingj1a/PinKeep/discussions
+    about: 分享使用场景、提问或交流经验，请勿提交私人素材。
+  - name: 私密安全报告 / Security
+    url: https://github.com/ingj1a/PinKeep/security/advisories/new
+    about: 漏洞、账户或隐私问题请通过私密渠道报告。

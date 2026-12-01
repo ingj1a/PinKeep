@@ -26,7 +26,9 @@
 
 ## 下载与使用
 
-适用 Chrome 116+。发行后请从 [Releases](https://github.com/ingj1a/PinKeep/releases) 获取明确标注的安装 ZIP，不要下载自动生成的 Source code 压缩包。[安装与更新说明](INSTALL.md) · [权限说明](PERMISSIONS.md) · [隐私说明](PRIVACY.md)
+最低要求 Chrome 116；当前生产候选已在 Windows / Chrome 143 的受控环境实测，其他版本与真实站点覆盖仍待用户验证。发行后请从 [Releases](https://github.com/ingj1a/PinKeep/releases) 获取明确标注的安装 ZIP，不要下载自动生成的 Source code 压缩包。
+
+[安装与更新说明](INSTALL.md) · [常见问题](FAQ.md) · [权限说明](PERMISSIONS.md) · [隐私说明](PRIVACY.md)
 
 ## 工程验证
 
@@ -34,7 +36,9 @@
 
 ## 反馈与支持
 
-欢迎通过 [Issues](https://github.com/ingj1a/PinKeep/issues) 提交可复现问题和功能建议。请勿公开提交账户信息、私人 URL 或敏感日志；安全问题参考 [SECURITY.md](SECURITY.md)。爱发电支持入口由维护者确认后公布。
+通过 [Issues](https://github.com/ingj1a/PinKeep/issues/new/choose) 提交可复现问题和功能建议，通过 [Discussions](https://github.com/ingj1a/PinKeep/discussions) 交流使用场景和经验。反馈时请附 PinKeep/Chrome/系统版本、素材类型、操作步骤与实际结果，帮助验证不同设备和网站的表现。请勿公开提交账户信息、私人 URL 或敏感日志；安全问题参考 [SECURITY.md](SECURITY.md)。
+
+关注更新可使用 GitHub 的 Watch → Custom → Releases。爱发电支持入口由维护者确认后公布；赞助将作为自愿支持，不承诺尚未实现的功能。
 
 ## 授权与使用边界
 
